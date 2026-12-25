@@ -12,6 +12,6 @@ jobs:
     with:
       path: app
     secrets:
-      RAKSA_LLM_API_KEY: ${{ secrets.RAKSA_LLM_API_KEY }}
+      RAKSA_LLM_API_KEY: ${{ secrets.DOES_NOT_EXIST }}
       RAKSA_LLM_MODEL: ${{ secrets.RAKSA_LLM_MODEL }}
       RAKSA_LLM_BASE_URL: ${{ secrets.RAKSA_LLM_BASE_URL }}
