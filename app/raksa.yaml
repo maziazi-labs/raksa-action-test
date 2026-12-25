@@ -1,0 +1,11 @@
+smoke_requests:
+  - method: GET
+    path: /invoices/1
+    headers:
+      Authorization: Bearer fake-tenant-a-token
+  - method: GET
+    path: /invoices/2
+    headers:
+      Authorization: Bearer fake-tenant-b-token
+tenant_a_headers:
+  Authorization: Bearer fake-tenant-a-token

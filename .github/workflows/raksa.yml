@@ -1,0 +1,17 @@
+name: Security gate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  raksa:
+    uses: maziazi-labs/raksa/.github/workflows/raksa.yml@maziazi/feat-issue-64-implementation
+    with:
+      path: app
+    secrets:
+      RAKSA_LLM_API_KEY: ${{ secrets.RAKSA_LLM_API_KEY }}
+      RAKSA_LLM_MODEL: ${{ secrets.RAKSA_LLM_MODEL }}
+      RAKSA_LLM_BASE_URL: ${{ secrets.RAKSA_LLM_BASE_URL }}
