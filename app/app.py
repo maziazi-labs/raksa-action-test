@@ -41,3 +41,8 @@ def get_invoice(invoice_id: int, tenant: str = Depends(current_tenant)) -> dict[
     if invoice is None or invoice["tenant"] != tenant:
         raise HTTPException(status_code=404, detail="invoice not found")
     return invoice
+
+
+@app.get("/me")
+def get_me(tenant: str = Depends(current_tenant)) -> dict[str, str]:
+    return {"tenant": tenant}
