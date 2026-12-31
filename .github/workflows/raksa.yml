@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   raksa:
-    uses: maziazi-labs/raksa/.github/workflows/raksa.yml@maziazi/feat-issue-64-implementation
+    uses: maziazi-labs/raksa/.github/workflows/raksa.yml@v0.9.3
     with:
       path: app
     secrets:
